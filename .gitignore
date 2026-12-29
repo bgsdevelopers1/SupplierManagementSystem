@@ -1,0 +1,5 @@
+.env
+Supply_Management_System/.env
+*.log
+.DS_Store
+Thumbs.db

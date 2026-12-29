@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: supplier-management-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: CLOUDFLARE_ACCOUNT_ID
+        value: "87a5e5b3e1dc0447e941d4a538572219"
+      - key: CLOUDFLARE_D1_DATABASE_ID
+        value: "419776b4-828b-42cd-847f-d0277385626c"
+      - key: CLOUDFLARE_API_TOKEN
+        sync: false
